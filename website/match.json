@@ -1,16 +1,16 @@
 {
   "competition": "Eredivisie",
   "season": "2026",
-  "updatedAt": "2026-11-28T07:58:28.369Z",
+  "updatedAt": "2026-11-28T20:15:20.657Z",
   "match": {
-    "utcDate": "2026-11-28T17:45:00Z",
+    "utcDate": "2026-12-05T19:00:00Z",
     "homeTeam": {
-      "name": "PSV",
-      "tla": "PSV"
+      "name": "AZ",
+      "tla": "AZ"
     },
     "awayTeam": {
-      "name": "Go Ahead",
-      "tla": "GOA"
+      "name": "PSV",
+      "tla": "PSV"
     },
     "venue": null
   }
