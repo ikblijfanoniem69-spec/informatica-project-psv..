@@ -1,7 +1,7 @@
 {
   "competition": "Eredivisie",
   "season": "2026",
-  "updatedAt": "2026-11-29T07:38:57.319Z",
+  "updatedAt": "2026-11-29T20:39:17.003Z",
   "standings": [
     {
       "position": 1,
@@ -13,50 +13,50 @@
     },
     {
       "position": 2,
-      "name": "AFC Ajax",
-      "shortName": "Ajax",
-      "tla": "AJA",
-      "playedGames": 13,
-      "points": 28
-    },
-    {
-      "position": 3,
       "name": "FC Twente '65",
       "shortName": "Twente",
       "tla": "TWE",
-      "playedGames": 13,
-      "points": 27
+      "playedGames": 14,
+      "points": 30
+    },
+    {
+      "position": 3,
+      "name": "AFC Ajax",
+      "shortName": "Ajax",
+      "tla": "AJA",
+      "playedGames": 14,
+      "points": 29
     },
     {
       "position": 4,
       "name": "AZ",
       "shortName": "AZ",
       "tla": "AZ",
-      "playedGames": 13,
-      "points": 26
+      "playedGames": 14,
+      "points": 27
     },
     {
       "position": 5,
-      "name": "Feyenoord Rotterdam",
-      "shortName": "Feyenoord",
-      "tla": "FEY",
-      "playedGames": 13,
-      "points": 25
-    },
-    {
-      "position": 6,
       "name": "SC Heerenveen",
       "shortName": "Heerenveen",
       "tla": "HEE",
-      "playedGames": 13,
-      "points": 24
+      "playedGames": 14,
+      "points": 27
+    },
+    {
+      "position": 6,
+      "name": "Feyenoord Rotterdam",
+      "shortName": "Feyenoord",
+      "tla": "FEY",
+      "playedGames": 14,
+      "points": 26
     },
     {
       "position": 7,
       "name": "Fortuna Sittard",
       "shortName": "Sittard",
       "tla": "SIT",
-      "playedGames": 13,
+      "playedGames": 14,
       "points": 23
     },
     {
@@ -96,32 +96,32 @@
       "name": "PEC Zwolle",
       "shortName": "Zwolle",
       "tla": "ZWO",
-      "playedGames": 13,
-      "points": 15
+      "playedGames": 14,
+      "points": 16
     },
     {
       "position": 13,
-      "name": "NEC",
-      "shortName": "NEC",
-      "tla": "NEC",
-      "playedGames": 13,
-      "points": 14
+      "name": "FC Utrecht",
+      "shortName": "Utrecht",
+      "tla": "UTR",
+      "playedGames": 14,
+      "points": 15
     },
     {
       "position": 14,
+      "name": "NEC",
+      "shortName": "NEC",
+      "tla": "NEC",
+      "playedGames": 14,
+      "points": 14
+    },
+    {
+      "position": 15,
       "name": "Sparta Rotterdam",
       "shortName": "Sparta",
       "tla": "SPA",
       "playedGames": 14,
       "points": 13
-    },
-    {
-      "position": 15,
-      "name": "FC Utrecht",
-      "shortName": "Utrecht",
-      "tla": "UTR",
-      "playedGames": 13,
-      "points": 12
     },
     {
       "position": 16,
@@ -136,7 +136,7 @@
       "name": "ADO Den Haag",
       "shortName": "Den Haag",
       "tla": "ADO",
-      "playedGames": 13,
+      "playedGames": 14,
       "points": 9
     },
     {
