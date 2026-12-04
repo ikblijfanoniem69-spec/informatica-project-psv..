@@ -1,7 +1,7 @@
 {
   "competition": "Eredivisie",
   "season": "2026",
-  "updatedAt": "2026-12-04T08:00:06.155Z",
+  "updatedAt": "2026-12-04T20:57:25.350Z",
   "standings": [
     {
       "position": 1,
@@ -69,6 +69,14 @@
     },
     {
       "position": 9,
+      "name": "FC Groningen",
+      "shortName": "Groningen",
+      "tla": "GRO",
+      "playedGames": 15,
+      "points": 17
+    },
+    {
+      "position": 10,
       "name": "Go Ahead Eagles",
       "shortName": "Go Ahead",
       "tla": "GOA",
@@ -76,20 +84,12 @@
       "points": 17
     },
     {
-      "position": 10,
+      "position": 11,
       "name": "SBV Excelsior",
       "shortName": "Excelsior",
       "tla": "EXC",
       "playedGames": 14,
       "points": 17
-    },
-    {
-      "position": 11,
-      "name": "FC Groningen",
-      "shortName": "Groningen",
-      "tla": "GRO",
-      "playedGames": 14,
-      "points": 16
     },
     {
       "position": 12,
@@ -128,8 +128,8 @@
       "name": "Telstar 1963",
       "shortName": "Telstar",
       "tla": "TEL",
-      "playedGames": 14,
-      "points": 10
+      "playedGames": 15,
+      "points": 11
     },
     {
       "position": 17,
