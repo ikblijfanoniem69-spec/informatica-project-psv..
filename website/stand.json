@@ -1,7 +1,7 @@
 {
   "competition": "Eredivisie",
   "season": "2026",
-  "updatedAt": "2026-12-06T07:44:54.876Z",
+  "updatedAt": "2026-12-06T20:40:14.332Z",
   "standings": [
     {
       "position": 1,
@@ -13,34 +13,34 @@
     },
     {
       "position": 2,
-      "name": "FC Twente '65",
-      "shortName": "Twente",
-      "tla": "TWE",
-      "playedGames": 14,
-      "points": 30
-    },
-    {
-      "position": 3,
       "name": "AFC Ajax",
       "shortName": "Ajax",
       "tla": "AJA",
-      "playedGames": 14,
-      "points": 29
+      "playedGames": 15,
+      "points": 32
+    },
+    {
+      "position": 3,
+      "name": "FC Twente '65",
+      "shortName": "Twente",
+      "tla": "TWE",
+      "playedGames": 15,
+      "points": 30
     },
     {
       "position": 4,
+      "name": "SC Heerenveen",
+      "shortName": "Heerenveen",
+      "tla": "HEE",
+      "playedGames": 15,
+      "points": 30
+    },
+    {
+      "position": 5,
       "name": "AZ",
       "shortName": "AZ",
       "tla": "AZ",
       "playedGames": 15,
-      "points": 27
-    },
-    {
-      "position": 5,
-      "name": "SC Heerenveen",
-      "shortName": "Heerenveen",
-      "tla": "HEE",
-      "playedGames": 14,
       "points": 27
     },
     {
@@ -61,14 +61,22 @@
     },
     {
       "position": 8,
-      "name": "SC Cambuur-Leeuwarden",
-      "shortName": "Cambuur",
-      "tla": "CAM",
-      "playedGames": 14,
-      "points": 19
+      "name": "Go Ahead Eagles",
+      "shortName": "Go Ahead",
+      "tla": "GOA",
+      "playedGames": 15,
+      "points": 20
     },
     {
       "position": 9,
+      "name": "SC Cambuur-Leeuwarden",
+      "shortName": "Cambuur",
+      "tla": "CAM",
+      "playedGames": 15,
+      "points": 19
+    },
+    {
+      "position": 10,
       "name": "FC Groningen",
       "shortName": "Groningen",
       "tla": "GRO",
@@ -76,19 +84,11 @@
       "points": 17
     },
     {
-      "position": 10,
+      "position": 11,
       "name": "NEC",
       "shortName": "NEC",
       "tla": "NEC",
       "playedGames": 15,
-      "points": 17
-    },
-    {
-      "position": 11,
-      "name": "Go Ahead Eagles",
-      "shortName": "Go Ahead",
-      "tla": "GOA",
-      "playedGames": 14,
       "points": 17
     },
     {
@@ -112,7 +112,7 @@
       "name": "FC Utrecht",
       "shortName": "Utrecht",
       "tla": "UTR",
-      "playedGames": 14,
+      "playedGames": 15,
       "points": 15
     },
     {
