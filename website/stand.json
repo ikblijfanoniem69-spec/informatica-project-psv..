@@ -1,7 +1,7 @@
 {
   "competition": "Eredivisie",
   "season": "2026",
-  "updatedAt": "2026-12-12T09:43:14.617Z",
+  "updatedAt": "2026-12-13T04:36:55.558Z",
   "standings": [
     {
       "position": 1,
@@ -13,6 +13,14 @@
     },
     {
       "position": 2,
+      "name": "SC Heerenveen",
+      "shortName": "Heerenveen",
+      "tla": "HEE",
+      "playedGames": 16,
+      "points": 33
+    },
+    {
+      "position": 3,
       "name": "AFC Ajax",
       "shortName": "Ajax",
       "tla": "AJA",
@@ -20,18 +28,10 @@
       "points": 32
     },
     {
-      "position": 3,
+      "position": 4,
       "name": "FC Twente '65",
       "shortName": "Twente",
       "tla": "TWE",
-      "playedGames": 15,
-      "points": 30
-    },
-    {
-      "position": 4,
-      "name": "SC Heerenveen",
-      "shortName": "Heerenveen",
-      "tla": "HEE",
       "playedGames": 15,
       "points": 30
     },
@@ -56,19 +56,27 @@
       "name": "Fortuna Sittard",
       "shortName": "Sittard",
       "tla": "SIT",
-      "playedGames": 15,
+      "playedGames": 16,
       "points": 24
     },
     {
       "position": 8,
-      "name": "Go Ahead Eagles",
-      "shortName": "Go Ahead",
-      "tla": "GOA",
+      "name": "SBV Excelsior",
+      "shortName": "Excelsior",
+      "tla": "EXC",
       "playedGames": 15,
       "points": 20
     },
     {
       "position": 9,
+      "name": "Go Ahead Eagles",
+      "shortName": "Go Ahead",
+      "tla": "GOA",
+      "playedGames": 16,
+      "points": 20
+    },
+    {
+      "position": 10,
       "name": "SC Cambuur-Leeuwarden",
       "shortName": "Cambuur",
       "tla": "CAM",
@@ -76,7 +84,15 @@
       "points": 19
     },
     {
-      "position": 10,
+      "position": 11,
+      "name": "FC Utrecht",
+      "shortName": "Utrecht",
+      "tla": "UTR",
+      "playedGames": 16,
+      "points": 18
+    },
+    {
+      "position": 12,
       "name": "FC Groningen",
       "shortName": "Groningen",
       "tla": "GRO",
@@ -84,7 +100,7 @@
       "points": 17
     },
     {
-      "position": 11,
+      "position": 13,
       "name": "NEC",
       "shortName": "NEC",
       "tla": "NEC",
@@ -92,28 +108,12 @@
       "points": 17
     },
     {
-      "position": 12,
+      "position": 14,
       "name": "PEC Zwolle",
       "shortName": "Zwolle",
       "tla": "ZWO",
-      "playedGames": 15,
+      "playedGames": 16,
       "points": 17
-    },
-    {
-      "position": 13,
-      "name": "SBV Excelsior",
-      "shortName": "Excelsior",
-      "tla": "EXC",
-      "playedGames": 14,
-      "points": 17
-    },
-    {
-      "position": 14,
-      "name": "FC Utrecht",
-      "shortName": "Utrecht",
-      "tla": "UTR",
-      "playedGames": 15,
-      "points": 15
     },
     {
       "position": 15,
