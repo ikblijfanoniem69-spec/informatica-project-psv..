@@ -1,16 +1,16 @@
 {
   "competition": "Eredivisie",
   "season": "2026",
-  "updatedAt": "2026-12-13T04:36:56.465Z",
+  "updatedAt": "2026-12-13T21:52:42.542Z",
   "match": {
-    "utcDate": "2026-12-13T11:15:00Z",
+    "utcDate": "2026-12-20T19:00:00Z",
     "homeTeam": {
       "name": "PSV",
       "tla": "PSV"
     },
     "awayTeam": {
-      "name": "Telstar",
-      "tla": "TEL"
+      "name": "Zwolle",
+      "tla": "ZWO"
     },
     "venue": null
   }
