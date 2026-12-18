@@ -1,7 +1,7 @@
 {
   "competition": "Eredivisie",
   "season": "2026",
-  "updatedAt": "2026-12-18T12:56:59.592Z",
+  "updatedAt": "2026-12-18T22:07:58.657Z",
   "standings": [
     {
       "position": 1,
@@ -117,19 +117,19 @@
     },
     {
       "position": 15,
+      "name": "Telstar 1963",
+      "shortName": "Telstar",
+      "tla": "TEL",
+      "playedGames": 17,
+      "points": 14
+    },
+    {
+      "position": 16,
       "name": "Sparta Rotterdam",
       "shortName": "Sparta",
       "tla": "SPA",
       "playedGames": 15,
       "points": 13
-    },
-    {
-      "position": 16,
-      "name": "Telstar 1963",
-      "shortName": "Telstar",
-      "tla": "TEL",
-      "playedGames": 16,
-      "points": 11
     },
     {
       "position": 17,
@@ -144,7 +144,7 @@
       "name": "Willem II Tilburg",
       "shortName": "Willem II",
       "tla": "WII",
-      "playedGames": 16,
+      "playedGames": 17,
       "points": 8
     }
   ]
