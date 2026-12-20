@@ -1,7 +1,7 @@
 {
   "competition": "Eredivisie",
   "season": "2026",
-  "updatedAt": "2026-12-20T05:14:13.703Z",
+  "updatedAt": "2026-12-20T12:32:23.202Z",
   "standings": [
     {
       "position": 1,
@@ -61,17 +61,17 @@
     },
     {
       "position": 8,
-      "name": "FC Groningen",
-      "shortName": "Groningen",
-      "tla": "GRO",
-      "playedGames": 16,
-      "points": 20
-    },
-    {
-      "position": 9,
       "name": "NEC",
       "shortName": "NEC",
       "tla": "NEC",
+      "playedGames": 17,
+      "points": 23
+    },
+    {
+      "position": 9,
+      "name": "FC Groningen",
+      "shortName": "Groningen",
+      "tla": "GRO",
       "playedGames": 16,
       "points": 20
     },
@@ -136,7 +136,7 @@
       "name": "ADO Den Haag",
       "shortName": "Den Haag",
       "tla": "ADO",
-      "playedGames": 15,
+      "playedGames": 16,
       "points": 10
     },
     {
